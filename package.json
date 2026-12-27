@@ -1,0 +1,21 @@
+{
+  "name": "mindset-frameco-remotion",
+  "version": "1.0.0",
+  "description": "Mindset · FrameCo 动态思维模式 · Remotion 复刻",
+  "private": false,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render src/index.ts MindsetFrameco out/mindset-frameco.mp4"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.242",
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}
